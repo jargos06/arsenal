@@ -17,6 +17,15 @@ Générateur d'armes **fictives** — application de conception, génération pr
 
 ## Installation
 
+### Lanceur Windows (recommandé)
+
+1. Décompresse l'archive ZIP.
+2. Double-clique sur `LANCER_ARSENAL_FORGE.bat`.
+3. Au premier lancement, le script vérifie les dépendances. Si Node.js est absent, il propose de l'installer avec winget ; réponds `O` pour continuer.
+4. L'application s'ouvre automatiquement dans le navigateur. Laisse la fenêtre du lanceur ouverte pour garder le serveur actif.
+
+### Installation manuelle
+
 Prérequis : Node.js 18+ (compatible Windows 11).
 
 ```bash
@@ -47,7 +56,7 @@ src/
   storage/     Persistance IndexedDB (armes + historique)
   hooks/       Contexte global (CRUD, génération, toasts)
   utils/       Export PNG/JSON, import, préréglages
-scripts/       Tests smoke et e2e, captures d'écran
+scripts/       Tests smoke et e2e, captures d'écran, lanceur Windows
 ```
 
 ## Limites connues et évolutions prévues
